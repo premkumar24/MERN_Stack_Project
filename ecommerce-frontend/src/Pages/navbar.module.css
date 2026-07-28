@@ -1,0 +1,116 @@
+/* General Reset */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+  }
+  
+  /* Header Styles */
+  .appHeader {
+    background-color: #007bff;
+    color: white;
+    padding: 1rem 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  .appHeader .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+  
+  .appHeader nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 1rem;
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+  
+  .appHeader nav a.active,
+  .appHeader nav a:hover {
+    color: #ffd700;
+  }
+  
+  /* Layout Styles */
+  .appLayout {
+    display: flex;
+    margin: 1rem;
+    min-height: 500px;
+  }
+  
+  .appSidebar {
+    width: 250px;
+    background-color: #343a40;
+    color: white;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .appSidebar ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .appSidebar ul li {
+    margin: 1rem 0;
+  }
+  
+  .appSidebar ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+    padding: 0.5rem;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .appSidebar ul li a.active,
+  .appSidebar ul li a:hover {
+    background-color: #007bff;
+    color: white;
+  }
+  
+  /* Main Content */
+  .appContent {
+    flex: 1;
+    padding: 1rem;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Footer Styles */
+  .appFooter {
+    background-color: #343a40;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    border-radius: 8px;
+  }
+  
+  .appHeader nav a, .appSidebar ul li a {
+    color: white;
+    text-decoration: none;
+    margin: 0 1rem;
+    font-weight: bold;
+    transition: color 0.3s ease;
+    cursor: pointer; /* Ensure the links appear clickable */
+  }
+  
+  .appHeader nav a.active,
+  .appHeader nav a:hover,
+  .appSidebar ul li a.active,
+  .appSidebar ul li a:hover {
+    color: #ffd700;
+    background-color: #007bff;
+  }
+  

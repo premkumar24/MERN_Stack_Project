@@ -1,0 +1,186 @@
+/* Container for the product grid */
+.productGridContainer {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Loading spinner */
+  .loadingSpinner {
+    text-align: center;
+    font-size: 18px;
+    color: #777;
+  }
+  
+  /* Grid layout */
+  .productGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+  
+  /* Product card */
+  .productCard {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .productCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Product image */
+  .productImage {
+    max-width: 100%;
+    height: 150px;
+    object-fit: cover;
+    margin-bottom: 12px;
+    border-radius: 4px;
+  }
+  
+  /* Product title */
+  .productTitle {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 8px;
+  }
+  
+  /* Product price */
+  .productPrice {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 12px;
+  }
+  
+  /* Add to cart button */
+  .btnAddToCart {
+    padding: 10px 15px;
+    font-size: 14px;
+    color: #fff;
+    background-color: #007bff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .btnAddToCart:hover {
+    background-color: #0056b3;
+  }
+  
+  /* No products message */
+  .no-products {
+    text-align: center;
+    font-size: 18px;
+    color: #777;
+  }
+  /* Product Card */
+.productCard {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 16px;
+  position: relative;
+}
+
+/* Delete Button */
+.deleteBtn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  font-size: 16px;
+  cursor: pointer;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.deleteBtn:hover {
+  background-color: #c82333;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.modalContent h3 {
+  margin-bottom: 16px;
+}
+
+.modalContent button {
+  margin: 8px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.modalContent button:first-child {
+  background-color: #dc3545;
+  color: white;
+}
+
+.modalContent button:last-child {
+  background-color: #6c757d;
+  color: white;
+}
+
+.quantitySelector {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 8px 0;
+}
+
+.quantitySelector button {
+  background-color: #18b300;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.quantitySelector button:hover {
+  background-color: #18b300;
+}
+
+.quantitySelector input {
+  width: 37px;
+  text-align: right;
+  margin: 0 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+.btnAddToCart:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
